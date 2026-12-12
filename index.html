@@ -65,7 +65,8 @@ body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-ins
 .hist li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;padding:24px 0}
 .hist .yr{font-weight:700;white-space:nowrap}
 .hist h3{margin:0 0 4px;font-size:21px}
-.hist p{margin:0;color:#333}
+.hist p{margin:0;color:#333;max-width:70ch}
+.hist p.co{color:var(--mute);font-size:15px;margin:0 0 8px}
 .caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px}
 .caps h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:12px}
 .caps p{margin:0 0 14px;color:#333;max-width:52ch}
@@ -146,10 +147,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <section class="page gut"><div class="wrap">
     <h1 class="disp">Work history</h1>
     <ul class="rows hist">
-      <li><span class="yr">Jul 2025 – now</span><div><h3>Senior Production Artist &amp; Motion Designer</h3><p>Admark Studio, Cairo, serving JWT Jordan and Weber Shandwick Kuwait. Campaign adaptations for Google Ads, Meta, rich media and campaign sites, plus animated key visuals, storyboards and scripted videos.</p></div></li>
-      <li><span class="yr">2015 – 2025</span><div><h3>Freelance graphic designer &amp; production specialist</h3><p>Artwork finalization, prepress, packaging, social media, identity and motion for brands and agencies.</p></div></li>
-      <li><span class="yr">2010</span><div><h3>Bachelor of Law</h3><p>Ain Shams University. Fine arts studies at Helwan University (non-degree).</p></div></li>
+      <li><span class="yr">Jul 2025 – now</span><div><h3>Senior Production Artist &amp; Motion Graphics Designer</h3><p class="co">Admark Studio, serving JWT Jordan and Weber Shandwick Kuwait · Cairo</p><p>Finalizing artwork for print and digital, multi-format adaptations and versioning for every platform and placement, and turning static designs into reels and short-form video. Every file is checked for text, alignment, colour and brand before delivery.</p></div></li>
+      <li><span class="yr">Mar 2015 – Jun 2025</span><div><h3>Freelance Graphic Designer &amp; Production Specialist</h3><p class="co">Self-employed · Cairo</p><p>Print and packaging artwork carried through the full production workflow, from file setup to final delivery, working directly with print vendors on output. Motion and animated content for social media and marketing campaigns.</p></div></li>
+      <li><span class="yr">Mar 2014 – Mar 2015</span><div><h3>Senior Graphic Designer</h3><p class="co">El-Nagy Group (Tube, aluminium tubes · Link, stationery) · Cairo</p><p>Technical artwork for aluminium tube packaging and stationery, plus indoor and outdoor advertising.</p></div></li>
+      <li><span class="yr">May 2011 – Feb 2014</span><div><h3>Graphic Designer &amp; Prepress Specialist</h3><p class="co">Colorshack · Cairo</p><p>Prepress, colour separation and file preparation for CTP output, and running the computer-to-plate machines for press.</p></div></li>
+      <li><span class="yr">May 2011 – Feb 2014</span><div><h3>Graphic Designer</h3><p class="co">Gravity · Cairo</p><p>Visual materials from client briefs, prepared for final output and production.</p></div></li>
     </ul>
+    <div class="two" style="margin-top:64px">
+      <div><p class="sec-h">Education</p><ul class="rows"><li><b>Bachelor of Law</b> · Ain Shams University, 2010</li><li><b>Fine arts studies</b> (non-degree) · Helwan University, 2009</li></ul></div>
+      <div><p class="sec-h">Certifications</p><ul class="rows"><li><b>Advanced User Experience Design</b> · Udacity, 2022</li><li><b>Advanced Editing</b> · MADEV, 2009</li><li><b>Professional Diploma in Graphics</b> · YAT, 2005</li></ul></div>
+    </div>
   </div></section>
 </main>
 
@@ -159,11 +166,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="lede">The work that happens after the idea is approved, so it reaches every screen and every press without surprises.</p>
     <div class="caps">
       <div><h2 class="disp">Campaign adaptation</h2><p>One key visual rebuilt for every placement in the media plan, static and video.</p><div class="chips"><span>Google Ads</span><span>Meta</span><span>Rich media</span><span>Campaign sites</span><span>Static and MP4</span></div></div>
-      <div><h2 class="disp">Finalization and prepress</h2><p>Files that print right the first time, with problems caught before they reach the printer.</p><div class="chips"><span>Print-ready files</span><span>CMYK colour</span><span>Bleed and dielines</span><span>Brochures</span><span>Vehicle graphics</span></div></div>
-      <div><h2 class="disp">Packaging</h2><p>Packaging artwork carried from design through to production files.</p><div class="chips"><span>Cartons and labels</span><span>Dielines</span><span>Mock-ups</span></div></div>
+      <div><h2 class="disp">Finalization and prepress</h2><p>Files that print right the first time, with problems caught before they reach the printer.</p><div class="chips"><span>Print-ready files</span><span>CMYK and Pantone</span><span>Colour separation</span><span>CMYK / RGB conversion</span><span>Bleed and crop setup</span><span>CTP workflow</span><span>Error checking</span></div></div>
+      <div><h2 class="disp">Packaging</h2><p>Packaging artwork carried from design through to production files.</p><div class="chips"><span>Cartons and labels</span><span>Aluminium tubes</span><span>Stationery</span><span>Dielines</span></div></div>
       <div><h2 class="disp">Motion</h2><p>Key visuals and storyboards brought to life, and explainer videos built from a script.</p><div class="chips"><span>Animated key visuals</span><span>Storyboard to video</span><span>Explainer videos</span><span>AI voice-over</span></div></div>
       <div><h2 class="disp">AI in production</h2><p>AI used as a working tool, with every result checked and finished by hand.</p><div class="chips"><span>Reframing horizontal to vertical</span><span>Extending backgrounds</span><span>Generated shots</span></div></div>
-      <div><h2 class="disp">Tools</h2><p>The everyday kit.</p><div class="chips"><span>Illustrator</span><span>Photoshop</span><span>After Effects</span><span>Premiere</span></div></div>
+      <div><h2 class="disp">Tools</h2><p>The everyday kit.</p><div class="chips"><span>Illustrator</span><span>Photoshop</span><span>After Effects</span><span>Premiere Pro</span><span>Moho</span></div></div>
     </div>
     <p class="note">Draft copy, to check before going live.</p>
   </div></section>
@@ -174,10 +181,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <h1 class="disp">About</h1>
     <div>
       <p class="lede">I'm Nael, a senior artwork finalizer and production artist in Cairo. For more than 15 years I've taken approved creative and made it ready: campaign adaptations for social and display, files that print right, packaging, and motion.</p>
+      <p class="lede">I started in prepress, separating colour and running computer-to-plate machines, so I know what happens to a file after it leaves the screen. That's why I catch problems before the printer does.</p>
       <ul class="rows">
         <li>Behance · <a href="https://www.behance.net/naelasaad">behance.net/naelasaad</a></li>
+        <li>LinkedIn · <a href="https://eg.linkedin.com/in/naelasaad">linkedin.com/in/naelasaad</a></li>
         <li>Vimeo · <a href="https://vimeo.com/user220139154">vimeo.com/user220139154</a></li>
-        <li>Based in Cairo, Egypt</li>
+        <li>Based in Cairo, Egypt · Arabic and English</li>
       </ul>
       <p class="note">Draft copy, to check before going live.</p>
     </div>
