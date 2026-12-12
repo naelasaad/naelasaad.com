@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Nael Asaad, senior artwork finalizer and production artist in Cairo. Campaign adaptations, prepress, packaging and motion.">
+<title>Nael Asaad portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a studio portfolio read by agency creative leads
+   IDEA a production studio's index: everything finished, labelled and filed by format
+   PICTURE the project grid itself, led by the Toyota campaign and its formats drawn to scale
+   COLOUR pure white ground, near-black ink, grey panels, one signal red for marks
+   TYPE Archivo condensed 800 for display + Archivo 400 for text
+   LAYOUT laptop: headline band, brand wall, three-column grid; phone: one column in the same order */
+:root{color-scheme:light;--bg:#fff;--ink:#0b0b0b;--mute:#666;--line:#e4e4e4;--panel:#f2f2f2;--red:#e2231a}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{margin:0;font:16px/1.55 "Archivo",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1360px;margin:0 auto}
+.disp{font-weight:800;font-variation-settings:"wdth" 70;letter-spacing:-.02em;line-height:.98;margin:0}
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:11}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:16px;top:env(safe-area-inset-top,0px)}
+.logo{font-weight:800;font-variation-settings:"wdth" 75;font-size:20px;text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px}
+.top nav a{text-decoration:none;padding:4px 0;border-bottom:1.5px solid transparent}
+.top nav a:hover,.top nav a.on{border-color:var(--ink)}
+.hero{padding-block:clamp(48px,8vw,110px) clamp(28px,4vw,56px)}
+.hero h1{font-size:clamp(52px,8.6vw,124px)}
+.hero p{font-size:clamp(18px,1.6vw,22px);max-width:46ch;margin:26px 0 0;color:#333}
+.brands h2,.sec-h{font-size:14px;font-weight:500;color:var(--mute);margin:0 0 16px}
+.brands ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}
+.brands li{padding:18px 12px 18px 0;border-bottom:1px solid var(--line);font-weight:700;font-variation-settings:"wdth" 80;font-size:clamp(16px,1.5vw,20px);line-height:1.15}
+.projects{padding-block:clamp(48px,7vw,96px)}
+.bar{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.bar h2{font-size:clamp(34px,4.6vw,60px)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:14px;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.filters button:focus-visible,.card:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.card{text-decoration:none;display:block}
+.cover{aspect-ratio:4/3;background:var(--panel);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:20px}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .cover img{transform:scale(1.03)}
+.cover .t{font-weight:800;font-variation-settings:"wdth" 70;font-size:clamp(28px,2.8vw,40px);line-height:.95;letter-spacing:-.02em;max-width:92%}
+.cover.dark{background:var(--ink);color:#fff}
+.cover .play{position:absolute;top:20px;right:20px;width:44px;height:44px;border:1.5px solid #fff;border-radius:50%}
+.cover .play::after{content:"";position:absolute;left:17px;top:13px;border-left:13px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.card h3{margin:14px 0 2px;font-size:18px;font-weight:700}
+.meta{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mute)}
+.meta .tag{color:var(--ink)}
+.card p{margin:6px 0 0;font-size:15px;color:#333}
+.page{padding-block:clamp(48px,7vw,96px);min-height:70svh}
+.page h1{font-size:clamp(46px,7vw,96px);margin-bottom:28px}
+.lede{font-size:clamp(18px,1.6vw,21px);max-width:56ch;margin:0 0 40px;color:#333}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.rows li{padding:14px 0;border-bottom:1px solid var(--line)}
+.hist li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;padding:24px 0}
+.hist .yr{font-weight:700;white-space:nowrap}
+.hist h3{margin:0 0 4px;font-size:21px}
+.hist p{margin:0;color:#333}
+.caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 56px}
+.caps h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:12px}
+.caps p{margin:0 0 14px;color:#333;max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;border:1px solid var(--line);background:var(--panel);padding:5px 10px}
+.gal{position:relative;margin:8px 0 48px}
+.gal figure{position:absolute;margin:0;background:var(--panel)}
+.gal img{display:block;width:100%;height:100%;object-fit:cover}
+.sizes{--s:.12;display:flex;flex-wrap:wrap;align-items:flex-end;gap:22px 20px}
+.sz{display:flex;flex-direction:column;gap:8px}
+.sz div{width:calc(var(--w)*var(--s)*1px);height:calc(var(--h)*var(--s)*1px);border:1.5px solid var(--ink)}
+.sz.kv div{border-color:var(--red);background:#fdeceb}
+.sz span{font-size:13px;line-height:1.25;white-space:nowrap}
+.sz small{display:block;color:var(--mute);font-size:13px}
+.back{display:inline-block;font-size:14px;margin-bottom:28px;text-decoration:none;border-bottom:1px solid var(--ink)}
+.note{font-size:13px;color:var(--mute);margin-top:28px}
+footer{border-top:1px solid var(--line);padding-block:32px calc(env(safe-area-inset-bottom,0px) + 32px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brands ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){.two,.caps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.brands ul{grid-template-columns:repeat(2,minmax(0,1fr))}.top nav{gap:12px;font-size:13px}.top .wrap{flex-direction:column;align-items:flex-start;gap:8px;padding-block:12px}.hist li{grid-template-columns:minmax(0,1fr);gap:6px}.sizes{--s:.08}}
+</style>
+</head>
+<body>
+<header class="top gut"><div class="wrap">
+  <a class="logo" href="#">Nael Asaad</a>
+  <nav id="nav"><a href="#projects" data-v="home">Projects</a><a href="#history" data-v="history">Work History</a><a href="#capabilities" data-v="capabilities">Capabilities</a><a href="#about" data-v="about">About</a></nav>
+</div></header>
+
+<main data-view="home">
+  <section class="hero gut"><div class="wrap">
+    <h1 class="disp">Artwork finalization<br>&amp; production</h1>
+    <p>15+ years turning approved creative into files that run and print right: campaign adaptations, prepress, packaging and motion.</p>
+  </div></section>
+  <section class="brands gut"><div class="wrap">
+    <h2>Brands and agencies</h2>
+    <ul>
+      <li>Toyota Al-Markazia</li><li>JWT Jordan</li><li>Weber Shandwick Kuwait</li><li>Admark Studio</li><li>Bibliotheca Alexandrina</li>
+      <li>Green</li><li>Integromed</li><li>Queen Delivery</li><li>Elmal3ab</li><li>ElBorg</li>
+    </ul>
+  </div></section>
+  <section class="projects gut" id="projects"><div class="wrap">
+    <div class="bar">
+      <h2 class="disp">Selected projects</h2>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div></section>
+</main>
+
+<main data-view="toyota" hidden>
+  <section class="page gut"><div class="wrap">
+    <a class="back" href="#projects">All projects</a>
+    <h1 class="disp">Toyota Al-Markazia,<br>Ramadan offers</h1>
+    <div class="two">
+      <div>
+        <p class="lede" style="margin-bottom:24px">A Ramadan campaign for Toyota Al-Markazia in Jordan, built on illustrated key visuals. I took the approved key visuals and rebuilt them for every placement the media plan needed.</p>
+        <p class="sec-h">What was my role?</p>
+        <ul class="rows">
+          <li>Reframed each 4:5 key visual for vertical, square, landscape and banner sizes</li>
+          <li>Re-set Arabic headlines, prices and legal lines to stay readable at every size</li>
+          <li>Kept the logo lock-up, colour and painted texture consistent across the set</li>
+        </ul>
+        <p class="note">Key visuals: creative team. Adaptations: Nael Asaad. Draft copy, to check before going live.</p>
+      </div>
+      <div>
+        <p class="sec-h">Formats in this set, drawn to true relative scale</p>
+        <div class="sizes" id="sizes"></div>
+        <p class="note">Red is the source key visual. Everything in black was built from it.</p>
+      </div>
+    </div>
+    <p class="sec-h" style="margin-top:56px">The full set</p>
+    <div class="gal" id="gal"></div>
+  </div></section>
+</main>
+
+<main data-view="history" hidden>
+  <section class="page gut"><div class="wrap">
+    <h1 class="disp">Work history</h1>
+    <ul class="rows hist">
+      <li><span class="yr">Jul 2025 – now</span><div><h3>Senior Production Artist &amp; Motion Designer</h3><p>Admark Studio, Cairo, serving JWT Jordan and Weber Shandwick Kuwait. Campaign adaptations for Google Ads, Meta, rich media and campaign sites, plus animated key visuals, storyboards and scripted videos.</p></div></li>
+      <li><span class="yr">2015 – 2025</span><div><h3>Freelance graphic designer &amp; production specialist</h3><p>Artwork finalization, prepress, packaging, social media, identity and motion for brands and agencies.</p></div></li>
+      <li><span class="yr">2010</span><div><h3>Bachelor of Law</h3><p>Ain Shams University. Fine arts studies at Helwan University (non-degree).</p></div></li>
+    </ul>
+  </div></section>
+</main>
+
+<main data-view="capabilities" hidden>
+  <section class="page gut"><div class="wrap">
+    <h1 class="disp">Capabilities</h1>
+    <p class="lede">The work that happens after the idea is approved, so it reaches every screen and every press without surprises.</p>
+    <div class="caps">
+      <div><h2 class="disp">Campaign adaptation</h2><p>One key visual rebuilt for every placement in the media plan, static and video.</p><div class="chips"><span>Google Ads</span><span>Meta</span><span>Rich media</span><span>Campaign sites</span><span>Static and MP4</span></div></div>
+      <div><h2 class="disp">Finalization and prepress</h2><p>Files that print right the first time, with problems caught before they reach the printer.</p><div class="chips"><span>Print-ready files</span><span>CMYK colour</span><span>Bleed and dielines</span><span>Brochures</span><span>Vehicle graphics</span></div></div>
+      <div><h2 class="disp">Packaging</h2><p>Packaging artwork carried from design through to production files.</p><div class="chips"><span>Cartons and labels</span><span>Dielines</span><span>Mock-ups</span></div></div>
+      <div><h2 class="disp">Motion</h2><p>Key visuals and storyboards brought to life, and explainer videos built from a script.</p><div class="chips"><span>Animated key visuals</span><span>Storyboard to video</span><span>Explainer videos</span><span>AI voice-over</span></div></div>
+      <div><h2 class="disp">AI in production</h2><p>AI used as a working tool, with every result checked and finished by hand.</p><div class="chips"><span>Reframing horizontal to vertical</span><span>Extending backgrounds</span><span>Generated shots</span></div></div>
+      <div><h2 class="disp">Tools</h2><p>The everyday kit.</p><div class="chips"><span>Illustrator</span><span>Photoshop</span><span>After Effects</span><span>Premiere</span></div></div>
+    </div>
+    <p class="note">Draft copy, to check before going live.</p>
+  </div></section>
+</main>
+
+<main data-view="about" hidden>
+  <section class="page gut"><div class="wrap two">
+    <h1 class="disp">About</h1>
+    <div>
+      <p class="lede">I'm Nael, a senior artwork finalizer and production artist in Cairo. For more than 15 years I've taken approved creative and made it ready: campaign adaptations for social and display, files that print right, packaging, and motion.</p>
+      <ul class="rows">
+        <li>Behance · <a href="https://www.behance.net/naelasaad">behance.net/naelasaad</a></li>
+        <li>Vimeo · <a href="https://vimeo.com/user220139154">vimeo.com/user220139154</a></li>
+        <li>Based in Cairo, Egypt</li>
+      </ul>
+      <p class="note">Draft copy, to check before going live.</p>
+    </div>
+  </div></section>
+</main>
+
+<footer class="gut"><div class="wrap"><span>Nael Asaad · naelasaad.com</span><span>Artwork finalization &amp; production · Cairo</span></div></footer>
+
+<script>
+{
+const B="https://www.behance.net/gallery/";
+const P=[
+ {t:"Toyota Al-Markazia, Ramadan offers",c:"Adaptations",d:"Painted key visuals rebuilt for stories, feeds, desktop and display banners.",href:"#toyota",img:"img/hilux-desktop.jpg"},
+ {t:"Integromed",c:"Motion",d:"Introductory explainer video, animated from supplied elements to a ready script.",href:"https://vimeo.com/1102134644",v:1},
+ {t:"Queen Delivery",c:"Motion",d:"Introductory and Q&A explainer videos.",href:"https://vimeo.com/1102134252",v:1},
+ {t:"Explainer videos",c:"Motion",d:"Explainer videos and informative motion design.",href:B+"246597367/Explainer-Videos-Informative-Motion-Design",v:1},
+ {t:"Packaging design",c:"Packaging",d:"Carton and label artwork for a health product range.",href:B+"198862869/Packaging-Design"},
+ {t:"ElBorg van",c:"Print",d:"Vehicle graphics for a delivery van.",href:B+"64692001/ElBorg-Van-Design"},
+ {t:"Integral brochure",c:"Print",d:"Company brochure for a construction firm.",href:B+"64691781/Integral-brochure"},
+ {t:"Magazine covers",c:"Print",d:"A series of magazine cover designs.",href:B+"55877841/Magazine-Covers"},
+ {t:"Green identity",c:"Design",d:"Corporate identity applied from signage to store.",href:B+"120148661/Green-Corporate-Identity"},
+ {t:"Elmal3ab social",c:"Design",d:"Social media designs for a sports brand.",href:B+"137046351/Social-Media-Elmal3ab"},
+ {t:"BANTA social",c:"Design",d:"Social media designs.",href:B+"120151551/BANTA-Social-Media"},
+ {t:"SYDL social",c:"Design",d:"Social media designs for a pharmacy.",href:B+"120150803/SYDL-Social-Media"},
+ {t:"Logos, vol. 2",c:"Design",d:"A collection of logo designs.",href:B+"64692637/Logos-Vol-2"},
+ {t:"Logos, vol. 1",c:"Design",d:"A collection of logo designs.",href:B+"37610247/Logos-Vol-1"},
+ {t:"Bibliotheca Alexandrina workshop",c:"Design",d:"Work from a workshop at the Bibliotheca Alexandrina.",href:B+"41855859/Bibliotheca-Alexandrina-Workshop"}
+];
+const cats=["All","Adaptations","Print","Packaging","Motion","Design"];
+const grid=document.getElementById("grid"),fl=document.getElementById("filters");
+const ext=h=>h.startsWith("http");
+grid.innerHTML=P.map(p=>`<a class="card" data-c="${p.c}" href="${p.href}"${ext(p.href)?' target="_blank" rel="noopener"':""}>
+ <div class="cover${p.v?" dark":""}">${p.img?`<img src="${p.img}" alt="">`:`<span class="t">${p.t}</span>`}${p.v?'<span class="play" aria-hidden="true"></span>':""}</div>
+ <h3>${p.t}</h3><div class="meta"><span class="tag">${p.c}</span><span>${p.img?"Case study":p.v&&p.href.includes("vimeo")?"Vimeo ↗":"Behance ↗"}</span></div><p>${p.d}</p></a>`).join("");
+fl.innerHTML=cats.map((c,i)=>`<button type="button" aria-pressed="${i===0}" data-c="${c}">${c}</button>`).join("");
+fl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;fl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));const c=b.dataset.c;grid.querySelectorAll(".card").forEach(k=>k.hidden=!(c==="All"||k.dataset.c===c))});
+
+const views=[...document.querySelectorAll("main[data-view]")],navA=[...document.querySelectorAll("#nav a")];
+function route(){
+  const h=location.hash.slice(1);
+  const v=["toyota","history","capabilities","about"].includes(h)?h:"home";
+  views.forEach(m=>m.hidden=m.dataset.view!==v);
+  navA.forEach(a=>a.classList.toggle("on",a.dataset.v===v||(v==="toyota"&&a.dataset.v==="home")));
+  if(h==="projects")document.getElementById("projects").scrollIntoView();else scrollTo(0,0);
+  if(v==="toyota")drawGal();
+}
+addEventListener("hashchange",route);
+
+const sizes=[{w:2250,h:2812,a:"Key visual",b:"4:5 source",kv:1},{w:1920,h:1080,a:"1920 × 1080",b:"Desktop"},{w:1080,h:1920,a:"1080 × 1920",b:"Story"},{w:1080,h:1080,a:"1080 × 1080",b:"Feed"},{w:970,h:250,a:"970 × 250",b:"Billboard"},{w:750,h:375,a:"750 × 375",b:"Web"},{w:728,h:90,a:"728 × 90",b:"Leaderboard"},{w:300,h:600,a:"300 × 600",b:"Rich media"},{w:80,h:468,a:"80 × 468",b:"Skyscraper"}];
+document.getElementById("sizes").innerHTML=sizes.map(s=>`<div class="sz${s.kv?" kv":""}" style="--w:${s.w};--h:${s.h}"><div></div><span>${s.a}<small>${s.b}</small></span></div>`).join("");
+
+const G=[["camry-kv",2250,2812],["uc-story",1080,1920],["hilux-desktop",1920,1080],["corolla-300x600",300,600],["prado-kv",2250,2812],["prado-story",1080,1920],["highlander-970x250",970,250],["lineup-square",1080,1080],["timing-story",1080,1920],["uc-750x375",750,375],["mailbox-desktop",1920,1080],["key-story",1080,1920],["camry-728x90",728,90],["highlander-80x468",80,468]];
+const gal=document.getElementById("gal");
+gal.innerHTML=G.map(g=>`<figure><img src="img/${g[0]}.jpg" alt="${g[1]} × ${g[2]} adaptation" loading="lazy"></figure>`).join("");
+const figs=[...gal.children];
+function drawGal(){
+  const W=gal.clientWidth;if(!W)return;const gap=W<600?6:10,th=W<600?150:260;
+  let row=[],sum=0,y=0;
+  const flush=full=>{const n=row.length,rh=full?(W-gap*(n-1))/sum:th;let x=0;row.forEach(i=>{const w=G[i][1]/G[i][2]*rh;Object.assign(figs[i].style,{left:x+"px",top:y+"px",width:w+"px",height:rh+"px"});x+=w+gap});y+=rh+gap;row=[];sum=0};
+  G.forEach((g,i)=>{row.push(i);sum+=g[1]/g[2];if(sum*th+gap*(row.length-1)>=W)flush(true)});
+  if(row.length)flush(false);
+  gal.style.height=(y-gap)+"px";
+}
+const ro=new ResizeObserver(()=>{if(!gal.closest("main").hidden)drawGal()});ro.observe(gal);
+route();
+}
+</script>
+</body>
+</html>
